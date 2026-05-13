@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EnlightCloud Widget Dev Sandbox</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 800px; margin: 0 auto; padding: 40px 20px; background: #f5f7fa; color: #1a1a2e; }
+    h1 { font-size: 1.8rem; margin-bottom: 8px; }
+    h2 { font-size: 1.2rem; margin-top: 32px; }
+    p  { color: #6b7280; line-height: 1.6; }
+    .badge { display: inline-block; background: #dcfce7; color: #15803d; font-size: 12px; padding: 2px 8px; border-radius: 99px; margin-left: 8px; }
+  </style>
+</head>
+<body>
+  <h1>EnlightCloud Docs — Dev Sandbox <span class="badge">AI Widget Active</span></h1>
+  <p>This page simulates the docs site. The AI assistant widget should appear in the bottom-right corner.</p>
+  <p>Click the chat bubble to open the widget and ask a question about EnlightCloud.</p>
+  <h2>Virtual Machines</h2>
+  <p>Enlight Cloud enables customers to create virtual machines of their required configuration.</p>
+  <h2>Auto-scaling</h2>
+  <p>Configure horizontal and vertical scaling thresholds for your VMs.</p>
+
+  <script>
+    window.__EC_CONFIG__ = {
+      apiUrl: 'http://localhost:8001',
+      primaryColor: '#0066CC',
+      widgetTitle: 'Ask EnlightCloud'
+    };
+  </script>
+  <script src="/dist/enlightcloud-widget.js" defer></script>
+</body>
+</html>

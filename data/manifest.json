@@ -1,0 +1,716 @@
+[
+  {
+    "path": "output/html/latest.md",
+    "source_url": "https://docs.enlightcloud.com/latest/",
+    "title": "Enlight360Â° â Product OverviewÂ¶",
+    "word_count": 423
+  },
+  {
+    "path": "output/html/index.md",
+    "source_url": "https://docs.enlightcloud.com/",
+    "title": "Redirecting",
+    "word_count": 3
+  },
+  {
+    "path": "output/html/latest__getting_started.md",
+    "source_url": "https://docs.enlightcloud.com/latest/getting_started/",
+    "title": "Enlight 360Â°Â¶",
+    "word_count": 715
+  },
+  {
+    "path": "output/html/latest__Getting_Started__Installation_Guide.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Getting_Started/Installation_Guide/",
+    "title": "INSTALLATION GUIDE FOR Enlight 360Â° v9.6.1Â¶",
+    "word_count": 624
+  },
+  {
+    "path": "output/html/latest__Getting_Started__upgrade.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Getting_Started/upgrade/",
+    "title": "Upgrade",
+    "word_count": 160
+  },
+  {
+    "path": "output/html/latest__Login__Login_Section.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Login/Login_Section/",
+    "title": "Logging In",
+    "word_count": 192
+  },
+  {
+    "path": "output/html/latest__Login__Resetting.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Login/Resetting/",
+    "title": "Resetting Password",
+    "word_count": 59
+  },
+  {
+    "path": "output/html/latest__Login__Logout.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Login/Logout/",
+    "title": "Logging Out",
+    "word_count": 38
+  },
+  {
+    "path": "output/html/latest__IAM_Dashboard__User_Management_new.md",
+    "source_url": "https://docs.enlightcloud.com/latest/IAM_Dashboard/User_Management_new/",
+    "title": "User Management",
+    "word_count": 2223
+  },
+  {
+    "path": "output/html/latest__IAM_Dashboard__Admin_Settings.md",
+    "source_url": "https://docs.enlightcloud.com/latest/IAM_Dashboard/Admin_Settings/",
+    "title": "Admin Settings",
+    "word_count": 1681
+  },
+  {
+    "path": "output/html/latest__IAM_Dashboard__Logs.md",
+    "source_url": "https://docs.enlightcloud.com/latest/IAM_Dashboard/Logs/",
+    "title": "Logs",
+    "word_count": 310
+  },
+  {
+    "path": "output/html/latest__Cloud__overview.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Cloud/overview/",
+    "title": "OverviewÂ¶",
+    "word_count": 226
+  },
+  {
+    "path": "output/html/latest__Cloud__Templates.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Cloud/Templates/",
+    "title": "Templates",
+    "word_count": 739
+  },
+  {
+    "path": "output/html/latest__Cloud__VM.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Cloud/VM/",
+    "title": "VM",
+    "word_count": 5728
+  },
+  {
+    "path": "output/html/latest__Cloud__hsg.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Cloud/hsg/",
+    "title": "HSG (Horizontal Scaling Group)",
+    "word_count": 633
+  },
+  {
+    "path": "output/html/latest__Cloud__Workflow_Automation.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Cloud/Workflow_Automation/",
+    "title": "Workflow",
+    "word_count": 778
+  },
+  {
+    "path": "output/html/latest__Cloud__API_Gateway__API_Gateway_as_a_Service.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Cloud/API_Gateway/API_Gateway_as_a_Service/",
+    "title": "API Gateway as a ServiceÂ¶",
+    "word_count": 2112
+  },
+  {
+    "path": "output/html/latest__Cloud__queue.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Cloud/queue/",
+    "title": "Queue",
+    "word_count": 639
+  },
+  {
+    "path": "output/html/latest__Cloud__cloud_advisor.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Cloud/cloud_advisor/",
+    "title": "Cloud Advisor",
+    "word_count": 128
+  },
+  {
+    "path": "output/html/latest__Cloud__scheduler.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Cloud/scheduler/",
+    "title": "Scheduler",
+    "word_count": 335
+  },
+  {
+    "path": "output/html/latest__Cloud__Policy_Compliance.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Cloud/Policy_Compliance/",
+    "title": "Policy & Compliance",
+    "word_count": 401
+  },
+  {
+    "path": "output/html/latest__Cloud__Recyclebin.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Cloud/Recyclebin/",
+    "title": "Recycle Bin",
+    "word_count": 351
+  },
+  {
+    "path": "output/html/latest__Cloud__Settings.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Cloud/Settings/",
+    "title": "Settings",
+    "word_count": 577
+  },
+  {
+    "path": "output/html/latest__Cloud__Reports.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Cloud/Reports/",
+    "title": "ReportsÂ¶",
+    "word_count": 1675
+  },
+  {
+    "path": "output/html/latest__IPAM__SDN_Networks.md",
+    "source_url": "https://docs.enlightcloud.com/latest/IPAM/SDN_Networks/",
+    "title": "SDN Networks",
+    "word_count": 920
+  },
+  {
+    "path": "output/html/latest__IPAM__Admin.md",
+    "source_url": "https://docs.enlightcloud.com/latest/IPAM/Admin/",
+    "title": "Admin",
+    "word_count": 1490
+  },
+  {
+    "path": "output/html/latest__IPAM__System.md",
+    "source_url": "https://docs.enlightcloud.com/latest/IPAM/System/",
+    "title": "SDN ControllerÂ¶",
+    "word_count": 399
+  },
+  {
+    "path": "output/html/latest__Security_Groups__Security_Groups.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Security_Groups/Security_Groups/",
+    "title": "Security Groups",
+    "word_count": 475
+  },
+  {
+    "path": "output/html/latest__Security_Groups__Firewall_Policies.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Security_Groups/Firewall_Policies/",
+    "title": "Firewall PoliciesÂ¶",
+    "word_count": 104
+  },
+  {
+    "path": "output/html/latest__Security_Groups__Firewall_Rules.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Security_Groups/Firewall_Rules/",
+    "title": "Firewall RulesÂ¶",
+    "word_count": 272
+  },
+  {
+    "path": "output/html/latest__Quota_Module__Quota.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Quota_Module/Quota/",
+    "title": "Quota",
+    "word_count": 607
+  },
+  {
+    "path": "output/html/latest__Quota_Module__Admin.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Quota_Module/Admin/",
+    "title": "Admin",
+    "word_count": 513
+  },
+  {
+    "path": "output/html/latest__Quota_Module__System.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Quota_Module/System/",
+    "title": "System",
+    "word_count": 110
+  },
+  {
+    "path": "output/html/latest__Admin__Cloud_POD.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Admin/Cloud_POD/",
+    "title": "AdminÂ¶",
+    "word_count": 2329
+  },
+  {
+    "path": "output/html/latest__Cost_Analysis__Cost_Analysis.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Cost_Analysis/Cost_Analysis/",
+    "title": "Cost Analysis",
+    "word_count": 213
+  },
+  {
+    "path": "output/html/latest__DB_as_a_service__DB_as_a_service.md",
+    "source_url": "https://docs.enlightcloud.com/latest/DB_as_a_service/DB_as_a_service/",
+    "title": "DB as a ServiceÂ¶",
+    "word_count": 452
+  },
+  {
+    "path": "output/html/latest__Patch_Management__Agents.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Patch_Management/Agents/",
+    "title": "Patch Dashboard",
+    "word_count": 370
+  },
+  {
+    "path": "output/html/latest__Patch_Management__Patch_Deployment_and_scanning.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Patch_Management/Patch_Deployment_and_scanning/",
+    "title": "Patch Deployment and Scanning",
+    "word_count": 1026
+  },
+  {
+    "path": "output/html/latest__Patch_Management__All_Agents.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Patch_Management/All_Agents/",
+    "title": "Agent List",
+    "word_count": 2320
+  },
+  {
+    "path": "output/html/latest__Patch_Management__Install_Agents.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Patch_Management/Install_Agents/",
+    "title": "Remote InstallationÂ¶",
+    "word_count": 245
+  },
+  {
+    "path": "output/html/latest__Patch_Management__Discover_eNlight_VM.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Patch_Management/Discover_eNlight_VM/",
+    "title": "Discover eNlight VM",
+    "word_count": 80
+  },
+  {
+    "path": "output/html/latest__Patch_Management__Deployment_History.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Patch_Management/Deployment_History/",
+    "title": "Deployment HistoryÂ¶",
+    "word_count": 328
+  },
+  {
+    "path": "output/html/latest__Patch_Management__Compliance_Report.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Patch_Management/Compliance_Report/",
+    "title": "Compliance Report",
+    "word_count": 274
+  },
+  {
+    "path": "output/html/latest__Patch_Management__Logs.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Patch_Management/Logs/",
+    "title": "Queue LogsÂ¶",
+    "word_count": 443
+  },
+  {
+    "path": "output/html/latest__Patch_Management__Template.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Patch_Management/Template/",
+    "title": "Templates",
+    "word_count": 91
+  },
+  {
+    "path": "output/html/latest__Cloud__GPU_Overview.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Cloud/GPU_Overview/",
+    "title": "GPU Overview",
+    "word_count": 193
+  },
+  {
+    "path": "output/html/latest__Cloud__GPU.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Cloud/GPU/",
+    "title": "GPU",
+    "word_count": 2177
+  },
+  {
+    "path": "output/html/latest__Cloud__My_Requests.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Cloud/My_Requests/",
+    "title": "My Request",
+    "word_count": 760
+  },
+  {
+    "path": "output/html/latest__Cloud__GPU_Config.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Cloud/GPU_Config/",
+    "title": "GPU Config",
+    "word_count": 705
+  },
+  {
+    "path": "output/html/latest__api.md",
+    "source_url": "https://docs.enlightcloud.com/latest/api/",
+    "title": "eNlight API DocumentationÂ¶",
+    "word_count": 4
+  },
+  {
+    "path": "output/html/latest__Terraform__prerequisites.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Terraform/prerequisites/",
+    "title": "Prerequisites â eNlight Code GeneratorÂ¶",
+    "word_count": 1151
+  },
+  {
+    "path": "output/html/latest__api__Authentication.md",
+    "source_url": "https://docs.enlightcloud.com/latest/api/Authentication/",
+    "title": "Authentication and API Request WorkflowÂ¶",
+    "word_count": 695
+  },
+  {
+    "path": "output/html/latest__api__Cloud_Services.md",
+    "source_url": "https://docs.enlightcloud.com/latest/api/Cloud_Services/",
+    "title": "Project: Cloud ServiceÂ¶",
+    "word_count": 21258
+  },
+  {
+    "path": "output/html/latest__api__IPAM.md",
+    "source_url": "https://docs.enlightcloud.com/latest/api/IPAM/",
+    "title": "Project: IPAM ServiceÂ¶",
+    "word_count": 5482
+  },
+  {
+    "path": "output/html/latest__api__IAM_API.md",
+    "source_url": "https://docs.enlightcloud.com/latest/api/IAM_API/",
+    "title": "Project: IAM ServiceÂ¶",
+    "word_count": 9890
+  },
+  {
+    "path": "output/html/latest__api__Quota.md",
+    "source_url": "https://docs.enlightcloud.com/latest/api/Quota/",
+    "title": "Project: Quota ServiceÂ¶",
+    "word_count": 2595
+  },
+  {
+    "path": "output/html/latest__api__Billing.md",
+    "source_url": "https://docs.enlightcloud.com/latest/api/Billing/",
+    "title": "Project: Billing ServiceÂ¶",
+    "word_count": 3468
+  },
+  {
+    "path": "output/html/latest__api__Notification_Service.md",
+    "source_url": "https://docs.enlightcloud.com/latest/api/Notification_Service/",
+    "title": "Project: Notification ServiceÂ¶",
+    "word_count": 5691
+  },
+  {
+    "path": "output/html/latest__api__Feedback_Service.md",
+    "source_url": "https://docs.enlightcloud.com/latest/api/Feedback_Service/",
+    "title": "Feedback ServiceÂ¶",
+    "word_count": 913
+  },
+  {
+    "path": "output/html/latest__Terraform__docker-artifacts.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Terraform/docker-artifacts/",
+    "title": "Docker Artifacts â Usage GuideÂ¶",
+    "word_count": 777
+  },
+  {
+    "path": "output/html/latest__Terraform__terraform-provider.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Terraform/terraform-provider/",
+    "title": "Terraform Provider â Client Usage GuideÂ¶",
+    "word_count": 2109
+  },
+  {
+    "path": "output/html/latest__Terraform__terraform-docker-workspace.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Terraform/terraform-docker-workspace/",
+    "title": "Terraform Docker Workspace â Usage GuideÂ¶",
+    "word_count": 2300
+  },
+  {
+    "path": "output/html/latest__Terraform__policy-engine.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Terraform/policy-engine/",
+    "title": "Policy Engine â OPA + Sentinel Usage GuideÂ¶",
+    "word_count": 2529
+  },
+  {
+    "path": "output/html/latest__Terraform__drift-detection.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Terraform/drift-detection/",
+    "title": "Drift Detection Agent â Client Usage GuideÂ¶",
+    "word_count": 1008
+  },
+  {
+    "path": "output/html/latest__Terraform__terraform-outputs.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Terraform/terraform-outputs/",
+    "title": "Terraform Outputs â How to Use Data Source ResultsÂ¶",
+    "word_count": 1061
+  },
+  {
+    "path": "output/html/latest__eNlightCLI__eNlightCLI_Setup.md",
+    "source_url": "https://docs.enlightcloud.com/latest/eNlightCLI/eNlightCLI_Setup/",
+    "title": "Setup",
+    "word_count": 230
+  },
+  {
+    "path": "output/html/latest__Terraform__interactive-terminal.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Terraform/interactive-terminal/",
+    "title": "Interactive Terminal â Client Usage GuideÂ¶",
+    "word_count": 809
+  },
+  {
+    "path": "output/html/latest__Terraform__cli-tool.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Terraform/cli-tool/",
+    "title": "CLI Tool â Client Usage GuideÂ¶",
+    "word_count": 1506
+  },
+  {
+    "path": "output/html/latest__Terraform__cli-test-runner.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Terraform/cli-test-runner/",
+    "title": "CLI Test Runner â Usage GuideÂ¶",
+    "word_count": 871
+  },
+  {
+    "path": "output/html/latest__Terraform__cli-test-report.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Terraform/cli-test-report/",
+    "title": "testtttÂ¶",
+    "word_count": 14153
+  },
+  {
+    "path": "output/html/latest__Terraform__python-sdk.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Terraform/python-sdk/",
+    "title": "Python SDK â Client Usage GuideÂ¶",
+    "word_count": 832
+  },
+  {
+    "path": "output/html/latest__Terraform__dotnet-sdk.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Terraform/dotnet-sdk/",
+    "title": ".NET / C# SDK â Client Usage GuideÂ¶",
+    "word_count": 859
+  },
+  {
+    "path": "output/html/latest__Terraform__go-sdk.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Terraform/go-sdk/",
+    "title": "Go SDK â Client Usage GuideÂ¶",
+    "word_count": 778
+  },
+  {
+    "path": "output/html/latest__Terraform__javascript-sdk.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Terraform/javascript-sdk/",
+    "title": "JavaScript SDK â Client Usage GuideÂ¶",
+    "word_count": 699
+  },
+  {
+    "path": "output/html/latest__Terraform__java-sdk.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Terraform/java-sdk/",
+    "title": "Java SDK â Client Usage GuideÂ¶",
+    "word_count": 783
+  },
+  {
+    "path": "output/html/latest__Terraform__pulumi-sdk.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Terraform/pulumi-sdk/",
+    "title": "Pulumi SDK â Client Usage GuideÂ¶",
+    "word_count": 870
+  },
+  {
+    "path": "output/html/latest__Terraform__typescript-sdk.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Terraform/typescript-sdk/",
+    "title": "TypeScript SDK â Client Usage GuideÂ¶",
+    "word_count": 850
+  },
+  {
+    "path": "output/html/latest__Terraform__cloudformation-engine.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Terraform/cloudformation-engine/",
+    "title": "CloudFormation Engine â Client Usage GuideÂ¶",
+    "word_count": 1093
+  },
+  {
+    "path": "output/html/latest__how_to__3tdeploy.md",
+    "source_url": "https://docs.enlightcloud.com/latest/how_to/3tdeploy/",
+    "title": "3-Tier Architecture DeploymentÂ¶",
+    "word_count": 236
+  },
+  {
+    "path": "output/html/latest__how_to__SDN_to_firewall_architecture.md",
+    "source_url": "https://docs.enlightcloud.com/latest/how_to/SDN_to_firewall_architecture/",
+    "title": "SDN to Firewall NAT ArchitectureÂ¶",
+    "word_count": 624
+  },
+  {
+    "path": "output/html/latest__how_to__Scalling.md",
+    "source_url": "https://docs.enlightcloud.com/latest/how_to/Scalling/",
+    "title": "Set up automatic scaling on your virtual machineÂ¶",
+    "word_count": 365
+  },
+  {
+    "path": "output/html/latest__how_to__Keycloak.md",
+    "source_url": "https://docs.enlightcloud.com/latest/how_to/Keycloak/",
+    "title": "Keycloak Login IntegrationÂ¶",
+    "word_count": 283
+  },
+  {
+    "path": "output/html/latest__how_to__ForecastSetup.md",
+    "source_url": "https://docs.enlightcloud.com/latest/how_to/ForecastSetup/",
+    "title": "Enable Predictive AnalysisÂ¶",
+    "word_count": 936
+  },
+  {
+    "path": "output/html/latest__how_to__ForecastServiceDeploymentGuide.md",
+    "source_url": "https://docs.enlightcloud.com/latest/how_to/ForecastServiceDeploymentGuide/",
+    "title": "Install Predictive Analysis PluginÂ¶",
+    "word_count": 1472
+  },
+  {
+    "path": "output/html/latest__how_to__PatchAgentStatus.md",
+    "source_url": "https://docs.enlightcloud.com/latest/how_to/PatchAgentStatus/",
+    "title": "Restore Connectivity When an Agent Becomes InactiveÂ¶",
+    "word_count": 346
+  },
+  {
+    "path": "output/html/latest__change_logs__v9_x__v9_7_2.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v9.x/v9_7_2/",
+    "title": "Release  v9.7.2Â¶",
+    "word_count": 716
+  },
+  {
+    "path": "output/html/latest__change_logs__v9_x__v9_7_1.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v9.x/v9_7_1/",
+    "title": "Release v9.7.1Â¶",
+    "word_count": 825
+  },
+  {
+    "path": "output/html/latest__change_logs__v9_x__v9_7.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v9.x/v9_7/",
+    "title": "Release v9.7Â¶",
+    "word_count": 548
+  },
+  {
+    "path": "output/html/latest__change_logs__v9_x__v9_6_2.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v9.x/v9_6_2/",
+    "title": "Release v9.6.2Â¶",
+    "word_count": 502
+  },
+  {
+    "path": "output/html/latest__change_logs__v9_x__v9_6_1.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v9.x/v9_6_1/",
+    "title": "Release v9.6.1Â¶",
+    "word_count": 799
+  },
+  {
+    "path": "output/html/latest__change_logs__v9_x__v9_6.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v9.x/v9_6/",
+    "title": "Release v9.6Â¶",
+    "word_count": 747
+  },
+  {
+    "path": "output/html/latest__change_logs__v9_x__v9_5_1.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v9.x/v9_5_1/",
+    "title": "Release v9.5.1Â¶",
+    "word_count": 801
+  },
+  {
+    "path": "output/html/latest__change_logs__v9_x__v9_5.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v9.x/v9_5/",
+    "title": "Release v9.5Â¶",
+    "word_count": 770
+  },
+  {
+    "path": "output/html/latest__change_logs__v9_x__v9_4_1.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v9.x/v9_4_1/",
+    "title": "Release v9.4.1Â¶",
+    "word_count": 491
+  },
+  {
+    "path": "output/html/latest__change_logs__v9_x__v9_4.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v9.x/v9_4/",
+    "title": "Release v9.4Â¶",
+    "word_count": 536
+  },
+  {
+    "path": "output/html/latest__change_logs__v9_x__v9_3_1.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v9.x/v9_3_1/",
+    "title": "Release v9.3.1Â¶",
+    "word_count": 628
+  },
+  {
+    "path": "output/html/latest__change_logs__v9_x__v9_3.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v9.x/v9_3/",
+    "title": "Release v9.3Â¶",
+    "word_count": 624
+  },
+  {
+    "path": "output/html/latest__change_logs__v9_x__v9_2_1.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v9.x/v9_2_1/",
+    "title": "Release v9.2.1Â¶",
+    "word_count": 572
+  },
+  {
+    "path": "output/html/latest__change_logs__v9_x__v9_2.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v9.x/v9_2/",
+    "title": "Release v9.2Â¶",
+    "word_count": 494
+  },
+  {
+    "path": "output/html/latest__change_logs__v9_x__v9_1_1.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v9.x/v9_1_1/",
+    "title": "Release v9.1.1Â¶",
+    "word_count": 516
+  },
+  {
+    "path": "output/html/latest__change_logs__v9_x__v9_1.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v9.x/v9_1/",
+    "title": "v9.1 ReleaseÂ¶",
+    "word_count": 428
+  },
+  {
+    "path": "output/html/latest__change_logs__v9_x__v9_0_1.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v9.x/v9_0_1/",
+    "title": "Release v9.0.1Â¶",
+    "word_count": 400
+  },
+  {
+    "path": "output/html/latest__change_logs__v9_x__v9_0.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v9.x/v9_0/",
+    "title": "Release v9.0Â¶",
+    "word_count": 568
+  },
+  {
+    "path": "output/html/latest__change_logs__v8_x__v8_9_1.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v8.x/v8_9_1/",
+    "title": "Release v8.9.1Â¶",
+    "word_count": 533
+  },
+  {
+    "path": "output/html/latest__change_logs__v8_x__v8_9.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v8.x/v8_9/",
+    "title": "Release v8.9Â¶",
+    "word_count": 667
+  },
+  {
+    "path": "output/html/latest__change_logs__v8_x__v8_8_1.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v8.x/v8_8_1/",
+    "title": "Release v8.8.1Â¶",
+    "word_count": 482
+  },
+  {
+    "path": "output/html/latest__change_logs__v8_x__v8_8.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v8.x/v8_8/",
+    "title": "Release v8.8Â¶",
+    "word_count": 547
+  },
+  {
+    "path": "output/html/latest__change_logs__v8_x__v8_7.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v8.x/v8_7/",
+    "title": "Release v8.7Â¶",
+    "word_count": 526
+  },
+  {
+    "path": "output/html/latest__change_logs__v8_x__v8_6_1.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v8.x/v8_6_1/",
+    "title": "Release v8.6.1Â¶",
+    "word_count": 539
+  },
+  {
+    "path": "output/html/latest__change_logs__v8_x__v8_6.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v8.x/v8_6/",
+    "title": "Release v8.6Â¶",
+    "word_count": 739
+  },
+  {
+    "path": "output/html/latest__change_logs__v8_x__v8_5_2.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v8.x/v8_5_2/",
+    "title": "Release v8.5.2Â¶",
+    "word_count": 390
+  },
+  {
+    "path": "output/html/latest__change_logs__v8_x__v8_5_1.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v8.x/v8_5_1/",
+    "title": "Release v8.5.1Â¶",
+    "word_count": 482
+  },
+  {
+    "path": "output/html/latest__change_logs__v8_x__v8_5.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v8.x/v8_5/",
+    "title": "Release v8.5Â¶",
+    "word_count": 405
+  },
+  {
+    "path": "output/html/latest__change_logs__v8_x__v8_4.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v8.x/v8_4/",
+    "title": "Release v8.4Â¶",
+    "word_count": 625
+  },
+  {
+    "path": "output/html/latest__change_logs__v8_x__v8_3.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v8.x/v8_3/",
+    "title": "Release v8.3Â¶",
+    "word_count": 567
+  },
+  {
+    "path": "output/html/latest__change_logs__v8_x__v8_2.md",
+    "source_url": "https://docs.enlightcloud.com/latest/change_logs/v8.x/v8_2/",
+    "title": "Release v8.2Â¶",
+    "word_count": 763
+  },
+  {
+    "path": "output/html/latest__Roadmap.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Roadmap/",
+    "title": "Roadmap",
+    "word_count": 675
+  },
+  {
+    "path": "output/html/latest__support__support.md",
+    "source_url": "https://docs.enlightcloud.com/latest/support/support/",
+    "title": "Support",
+    "word_count": 33
+  },
+  {
+    "path": "output/html/latest__Terraform.md",
+    "source_url": "https://docs.enlightcloud.com/latest/Terraform/",
+    "title": "eNlight Code Generator â Client Usage GuidesÂ¶",
+    "word_count": 572
+  }
+]

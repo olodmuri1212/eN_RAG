@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EnlightCloud AI Assistant</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 860px; margin: 0 auto; padding: 40px 20px; background: #f5f7fa; color: #1a1a2e; }
+    h1 { font-size: 1.8rem; margin-bottom: 8px; }
+    h2 { font-size: 1.2rem; margin-top: 32px; color: #0066CC; }
+    p  { color: #4b5563; line-height: 1.6; }
+    .badge { display: inline-block; background: #dcfce7; color: #15803d; font-size: 12px; padding: 2px 8px; border-radius: 99px; margin-left: 8px; }
+    .hint { background: #eff6ff; border-left: 3px solid #0066CC; padding: 12px 16px; border-radius: 4px; margin-top: 24px; font-size: 0.9rem; color: #1e40af; }
+  </style>
+</head>
+<body>
+  <h1>EnlightCloud Docs <span class="badge">AI Assistant Active</span></h1>
+  <p>This is the EnlightCloud RAG chatbot demo. The AI assistant widget appears in the <strong>bottom-right corner</strong>. Click the chat bubble and ask anything about EnlightCloud.</p>
+
+  <div class="hint">
+    Try asking: <em>"How do I create a VM?"</em> &nbsp;·&nbsp; <em>"How does auto-scaling work?"</em> &nbsp;·&nbsp; <em>"What Terraform resources are available?"</em>
+  </div>
+
+  <h2>Virtual Machines</h2>
+  <p>eNlight 360° lets you create and manage virtual machines with custom CPU, RAM, and storage configurations. Supports KVM and VMware hypervisors.</p>
+
+  <h2>Auto-scaling</h2>
+  <p>Configure horizontal and vertical scaling thresholds for your VMs. Auto-scaling adjusts resources dynamically based on CPU and RAM usage.</p>
+
+  <h2>Patch Management</h2>
+  <p>Schedule and deploy patches to individual VMs or entire groups. Define maintenance windows and patch templates for consistent updates.</p>
+
+  <h2>IAM & Security</h2>
+  <p>Role-based access control lets you manage user permissions across projects, organizations, and resources. Integrates with Keycloak for SSO.</p>
+
+  <script>
+    window.__EC_CONFIG__ = {
+      apiUrl: 'http://172.16.21.43/api',
+      primaryColor: '#0066CC',
+      widgetTitle: 'Ask EnlightCloud'
+    };
+  </script>
+  <script src="/widget/enlightcloud-widget.js" defer></script>
+</body>
+</html>

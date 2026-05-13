@@ -1,0 +1,59 @@
+# Python virtualenv
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+.env
+
+# Byte-compiled
+*.pyc
+
+# Index artifacts
+*.pickle
+*.pkl
+
+# Eval results
+eval/results/
+
+# Type checking
+.mypy_cache/
+.ruff_cache/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node / frontend
+node_modules/
+widget/dist/
+widget/.vite/
+
+# Docker volumes
+qdrant_data/
+redis_data/
+
+# Logs
+*.log
